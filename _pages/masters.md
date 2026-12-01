@@ -1,12 +1,8 @@
-
-
-## Current Masters Research Students ##
- * Nise O'Cuill, Integrated Masters (MAI)
- * Eva Chauffour, Integrated Masters (MAI)
- * Richard Kiernen, MSc Electronic Information Engineering
-
-## Alumni ##
  * [Dr. Shashwat Khandelwal](https://www.linkedin.com/in/shashwat-khandelwal-835770168/), PhD, first PhD graduate from RCSL, TCD, currently at [ARM](https://www.arm.com/), UK.
+ * [Dr. Hareesh V](https://www.linkedin.com/in/hareeshvnitc/), Post-doctoral Researcher, led RCSL contributions to the Horizon EU project [EMERALD](/projects/emerald/).
+ * Nise O'Cuill, Integrated Masters (MAI).
+ * Eva Chauffour, Integrated Masters (MAI).
+ * Richard Kiernen, MSc Electronic Information Engineering.
  * Keith Ahern, Integrated Masters (MAI), currently at [Intel](https://www.intel.ie/content/www/ie/en/company-overview/intel-in-ireland.html), Ireland.
  * Rosa Fernandez, Integrated Masters (MAI), currently at [Susquehanna](https://sig.com/), Ireland.
  * Xinlan Lin, MSc Electronic Information Engineering, currently at [Huawei](https://www.huawei.com/ie/), Ireland.
