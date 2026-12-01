@@ -30,13 +30,6 @@ profile_groups:
   - title: Postdoctoral Researchers
     profiles:
       - align: left
-        image: hareesh.jpeg
-        content: hareesh.md
-        image_circular: true # crops the image to make it circular
-        more_info: >
-          <p>Post-doctoral Researcher</p>
-          <p>RCSL, TCD</p>
-      - align: left
         image: bharath.jpg
         content: bharath.md
         image_circular: true # crops the image to make it circular
@@ -80,7 +73,7 @@ profile_groups:
         more_info: >
           <p>PhD Student</p>
           <p>RCSL, TCD</p>
-  - title: Masters Research Students and Alumni
+  - title: Alumni
     profiles:
       - content: masters.md
 ---
